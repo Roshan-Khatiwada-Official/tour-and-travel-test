@@ -14,6 +14,14 @@ const destinations = [
   { name: "Pokhara", province: "Gandaki", photo: "/images/packages/pokhara-city-lakes.jpg", packageId: "pokhara-city-lakes" },
   { name: "Chitwan", province: "Bagmati", photo: "/images/packages/chitwan-jungle-safari.jpg", packageId: "chitwan-jungle-safari" },
   { name: "Kathmandu Valley", province: "Bagmati", photo: "/images/site/kathmandu-valley.jpg", packageId: null },
+  { name: "Pashupatinath Temple", province: "Bagmati", photo: "/images/packages/pashupatinath-darshan.jpg", packageId: "pashupatinath-darshan" },
+  { name: "Swayambhunath", province: "Bagmati", photo: "/images/packages/swayambhunath-stupa-tour.jpg", packageId: "swayambhunath-stupa-tour" },
+  { name: "Boudhanath Stupa", province: "Bagmati", photo: "/images/packages/boudhanath-stupa-tour.jpg", packageId: "boudhanath-stupa-tour" },
+  { name: "Bhaktapur Durbar Square", province: "Bagmati", photo: "/images/packages/bhaktapur-durbar-square-tour.jpg", packageId: "bhaktapur-durbar-square-tour" },
+  { name: "Patan Durbar Square", province: "Bagmati", photo: "/images/packages/patan-durbar-square-tour.jpg", packageId: "patan-durbar-square-tour" },
+  { name: "Nagarkot", province: "Bagmati", photo: "/images/packages/nagarkot-sunrise-tour.jpg", packageId: "nagarkot-sunrise-tour" },
+  { name: "Chandragiri", province: "Bagmati", photo: "/images/packages/chandragiri-hills-tour.jpg", packageId: "chandragiri-hills-tour" },
+  { name: "Lo Manthang", province: "Gandaki", photo: "/images/packages/lo-manthang-upper-mustang-trek.jpg", packageId: "lo-manthang-upper-mustang-trek" },
 ];
 
 export default function Destinations() {

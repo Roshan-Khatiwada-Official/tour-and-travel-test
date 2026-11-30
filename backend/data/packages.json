@@ -642,5 +642,222 @@
         "amount": 0
       }
     ]
+  },
+  {
+    "id": "pashupatinath-darshan",
+    "title": "Pashupatinath Darshan Tour",
+    "category": "Pilgrimage",
+    "loc": "Kathmandu, Bagmati",
+    "days": 1,
+    "price": 3500,
+    "badge": "Pilgrimage",
+    "badgeClass": "badge-cultural",
+    "tags": ["Half-Day", "Licensed Guide"],
+    "sky": "#D97706",
+    "ground": "#78350F",
+    "rating": 5,
+    "photo": "/images/packages/pashupatinath-darshan.jpg",
+    "summary": "A guided darshan visit to the sacred Pashupatinath Temple, one of the holiest Hindu shrines dedicated to Lord Shiva.",
+    "itinerary": [
+      { "title": "Morning — Hotel pickup", "text": "Private transfer to the Pashupatinath Temple complex on the banks of the Bagmati River." },
+      { "title": "Temple darshan & aarti", "text": "Guided walk through the temple grounds, Aryaghat cremation ghats and sadhu encampments, with the evening aarti if timed." },
+      { "title": "Afternoon — Return transfer", "text": "Drop-off back at your hotel." }
+    ],
+    "inclusions": ["Private vehicle", "Licensed guide", "Temple area entry fee"],
+    "exclusions": ["Meals", "Personal expenses", "Tips"],
+    "priceBreakdown": [
+      { "label": "Package cost (per person)", "amount": 3500 },
+      { "label": "Temple entry fee", "amount": 0 }
+    ]
+  },
+  {
+    "id": "swayambhunath-stupa-tour",
+    "title": "Swayambhunath Stupa Tour",
+    "category": "Cultural",
+    "loc": "Kathmandu, Bagmati",
+    "days": 1,
+    "price": 3000,
+    "badge": "Cultural",
+    "badgeClass": "badge-cultural",
+    "tags": ["Half-Day", "UNESCO Site"],
+    "sky": "#CA8A04",
+    "ground": "#713F12",
+    "rating": 5,
+    "photo": "/images/packages/swayambhunath-stupa-tour.jpg",
+    "summary": "Visit the iconic 'Monkey Temple' hilltop stupa, a UNESCO World Heritage Site overlooking the Kathmandu Valley.",
+    "itinerary": [
+      { "title": "Morning — Hotel pickup", "text": "Drive to the base of Swayambhunath hill." },
+      { "title": "Stupa & viewpoint walk", "text": "Climb or drive to the stupa, guided tour of shrines, prayer wheels and the valley viewpoint." },
+      { "title": "Return transfer", "text": "Drop-off back at your hotel." }
+    ],
+    "inclusions": ["Private vehicle", "Licensed guide", "Monument entry fee"],
+    "exclusions": ["Meals", "Personal expenses", "Tips"],
+    "priceBreakdown": [
+      { "label": "Package cost (per person)", "amount": 3000 },
+      { "label": "Monument entry fee", "amount": 0 }
+    ]
+  },
+  {
+    "id": "boudhanath-stupa-tour",
+    "title": "Boudhanath Stupa Tour",
+    "category": "Cultural",
+    "loc": "Kathmandu, Bagmati",
+    "days": 1,
+    "price": 3000,
+    "badge": "Cultural",
+    "badgeClass": "badge-cultural",
+    "tags": ["Half-Day", "UNESCO Site"],
+    "sky": "#B45309",
+    "ground": "#451A03",
+    "rating": 5,
+    "photo": "/images/packages/boudhanath-stupa-tour.jpg",
+    "summary": "Explore one of the largest spherical stupas in the world, the spiritual heart of Kathmandu's Tibetan Buddhist community.",
+    "itinerary": [
+      { "title": "Morning — Hotel pickup", "text": "Drive to Boudhanath Stupa." },
+      { "title": "Stupa kora & monasteries", "text": "Walk the circumambulation path, visit surrounding monasteries and rooftop cafés." },
+      { "title": "Return transfer", "text": "Drop-off back at your hotel." }
+    ],
+    "inclusions": ["Private vehicle", "Licensed guide", "Monument entry fee"],
+    "exclusions": ["Meals", "Personal expenses", "Tips"],
+    "priceBreakdown": [
+      { "label": "Package cost (per person)", "amount": 3000 },
+      { "label": "Monument entry fee", "amount": 0 }
+    ]
+  },
+  {
+    "id": "bhaktapur-durbar-square-tour",
+    "title": "Bhaktapur Durbar Square Tour",
+    "category": "Cultural",
+    "loc": "Bhaktapur, Bagmati",
+    "days": 1,
+    "price": 4000,
+    "badge": "Heritage",
+    "badgeClass": "badge-cultural",
+    "tags": ["Full-Day", "UNESCO Site"],
+    "sky": "#A16207",
+    "ground": "#3F2305",
+    "rating": 5,
+    "photo": "/images/packages/bhaktapur-durbar-square-tour.jpg",
+    "summary": "A heritage walk through Bhaktapur's medieval squares, Newari architecture, pottery square and local street food.",
+    "itinerary": [
+      { "title": "Morning — Hotel pickup", "text": "Drive to Bhaktapur, the 'City of Devotees'." },
+      { "title": "Durbar Square walking tour", "text": "Guided walk through Durbar Square, Pottery Square and Taumadhi Square, with free time for local snacks like juju dhau." },
+      { "title": "Afternoon — Return transfer", "text": "Drop-off back at your hotel." }
+    ],
+    "inclusions": ["Private vehicle", "Licensed guide", "Heritage area entry fee"],
+    "exclusions": ["Meals", "Personal expenses", "Tips"],
+    "priceBreakdown": [
+      { "label": "Package cost (per person)", "amount": 4000 },
+      { "label": "Heritage area entry fee", "amount": 0 }
+    ]
+  },
+  {
+    "id": "patan-durbar-square-tour",
+    "title": "Patan Durbar Square Tour",
+    "category": "Cultural",
+    "loc": "Lalitpur, Bagmati",
+    "days": 1,
+    "price": 3500,
+    "badge": "Heritage",
+    "badgeClass": "badge-cultural",
+    "tags": ["Half-Day", "UNESCO Site"],
+    "sky": "#92400E",
+    "ground": "#431407",
+    "rating": 4,
+    "photo": "/images/packages/patan-durbar-square-tour.jpg",
+    "summary": "Discover Patan's ancient royal palace complex, Newari courtyards and the Patan Museum, the 'City of Fine Arts'.",
+    "itinerary": [
+      { "title": "Morning — Hotel pickup", "text": "Drive to Patan (Lalitpur), across the Bagmati River from Kathmandu." },
+      { "title": "Durbar Square & museum walk", "text": "Guided tour of the Durbar Square temples, courtyards and the Patan Museum." },
+      { "title": "Afternoon — Return transfer", "text": "Drop-off back at your hotel." }
+    ],
+    "inclusions": ["Private vehicle", "Licensed guide", "Durbar Square entry fee"],
+    "exclusions": ["Meals", "Personal expenses", "Tips"],
+    "priceBreakdown": [
+      { "label": "Package cost (per person)", "amount": 3500 },
+      { "label": "Durbar Square entry fee", "amount": 0 }
+    ]
+  },
+  {
+    "id": "nagarkot-sunrise-tour",
+    "title": "Nagarkot Sunrise Tour",
+    "category": "Nature",
+    "loc": "Bhaktapur, Bagmati",
+    "days": 2,
+    "price": 6500,
+    "badge": "Scenic",
+    "badgeClass": "badge-popular",
+    "tags": ["Viewpoint", "Himalayan Views"],
+    "sky": "#EA580C",
+    "ground": "#431407",
+    "rating": 5,
+    "photo": "/images/packages/nagarkot-sunrise-tour.jpg",
+    "summary": "An overnight escape to Nagarkot's hilltop viewpoints for sweeping Himalayan sunrise and sunset views.",
+    "itinerary": [
+      { "title": "Day 1 — Kathmandu to Nagarkot", "text": "Afternoon drive up to Nagarkot, sunset viewpoint walk and overnight stay." },
+      { "title": "Day 2 — Sunrise & return", "text": "Early sunrise viewpoint hike, breakfast, then return drive to Kathmandu." }
+    ],
+    "inclusions": ["Private vehicle", "Overnight hotel stay", "Breakfast", "Guide"],
+    "exclusions": ["Lunch & dinner", "Personal expenses", "Tips"],
+    "priceBreakdown": [
+      { "label": "Package cost (per person)", "amount": 6500 },
+      { "label": "Viewpoint access", "amount": 0 }
+    ]
+  },
+  {
+    "id": "chandragiri-hills-tour",
+    "title": "Chandragiri Hills Cable Car Tour",
+    "category": "Adventure",
+    "loc": "Kathmandu, Bagmati",
+    "days": 1,
+    "price": 5000,
+    "badge": "Scenic",
+    "badgeClass": "badge-popular",
+    "tags": ["Cable Car", "Himalayan Views"],
+    "sky": "#C2410C",
+    "ground": "#431407",
+    "rating": 4,
+    "photo": "/images/packages/chandragiri-hills-tour.jpg",
+    "summary": "A cable car ride up Chandragiri Hill for panoramic views of the Kathmandu Valley and the Himalayan range.",
+    "itinerary": [
+      { "title": "Morning — Hotel pickup", "text": "Drive to the Chandragiri cable car station at Thankot." },
+      { "title": "Cable car & summit", "text": "Scenic cable car ride to the hilltop, visit to the Bhaleshwor Mahadev Temple and viewpoint." },
+      { "title": "Afternoon — Return transfer", "text": "Cable car back down and drop-off at your hotel." }
+    ],
+    "inclusions": ["Private vehicle", "Round-trip cable car ticket", "Guide"],
+    "exclusions": ["Meals", "Personal expenses", "Tips"],
+    "priceBreakdown": [
+      { "label": "Package cost (per person)", "amount": 5000 },
+      { "label": "Cable car ticket", "amount": 0 }
+    ]
+  },
+  {
+    "id": "lo-manthang-upper-mustang-trek",
+    "title": "Lo Manthang Upper Mustang Trek",
+    "category": "Trekking",
+    "loc": "Mustang, Gandaki",
+    "days": 10,
+    "price": 135000,
+    "badge": "Restricted Area",
+    "badgeClass": "badge-adv",
+    "tags": ["High Altitude", "Restricted Area", "TAAN Verified"],
+    "sky": "#D97706",
+    "ground": "#451A03",
+    "rating": 5,
+    "photo": "/images/packages/lo-manthang-upper-mustang-trek.jpg",
+    "summary": "A journey into the walled former kingdom of Lo Manthang, deep in the arid trans-Himalayan landscape of Upper Mustang.",
+    "itinerary": [
+      { "title": "Day 1-2 — Kathmandu to Jomsom to Kagbeni", "text": "Fly to Pokhara then Jomsom, trek to Kagbeni, the gateway to Upper Mustang." },
+      { "title": "Day 3-5 — Kagbeni to Lo Manthang", "text": "Trek through the restricted area's high desert trails, Chele, Syangboche and Ghami." },
+      { "title": "Day 6 — Lo Manthang exploration", "text": "Explore the walled city, royal palace and ancient monasteries." },
+      { "title": "Day 7-9 — Return trek to Jomsom", "text": "Retrace the route via Dhakmar and Muktinath." },
+      { "title": "Day 10 — Fly back to Kathmandu", "text": "Return flight via Pokhara." }
+    ],
+    "inclusions": ["Restricted area permit", "Domestic flights", "Government-licensed guide", "Teahouse accommodation", "All trek meals"],
+    "exclusions": ["International flights", "Nepal visa", "Travel/rescue insurance", "Personal gear", "Tips"],
+    "priceBreakdown": [
+      { "label": "Package cost (per person)", "amount": 135000 },
+      { "label": "Restricted area permit", "amount": 0 }
+    ]
   }
 ]

@@ -14,3 +14,11 @@
 - **site/poon-hill.jpg** — "File:Poon hill sunrise.jpg" by Thapaliyashreeram, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File%3APoon%20hill%20sunrise.jpg
 - **site/thorong-la-pass.jpg** — "File:Muktinath Valley, View of Thorong La Pass, Mountains, Nepal.jpg" by Vyacheslav Argenberg, CC BY 4.0 — https://commons.wikimedia.org/wiki/File%3AMuktinath%20Valley%2C%20View%20of%20Thorong%20La%20Pass%2C%20Mountains%2C%20Nepal.jpg
 - **site/hero-himalaya.jpg** — "File:Mardi Treeking Route.jpg" by Lamichhanehemraj01234, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File%3AMardi%20Treeking%20Route.jpg
+- **pashupatinath-darshan.jpg** — "File:Pashupatinath Temple.jpg" by Prasantabasa, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Pashupatinath_Temple.jpg
+- **swayambhunath-stupa-tour.jpg** — "File:Swayambhunath, Kathmandu.jpg" by Shadow Ayush, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Swayambhunath,_Kathmandu.jpg
+- **boudhanath-stupa-tour.jpg** — "File:Boudhanath Stupa.jpg" by Pemba08, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Boudhanath_Stupa.jpg
+- **bhaktapur-durbar-square-tour.jpg** — "File:Bhaktapur Durbar Square.jpg" by Manoguru, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Bhaktapur_Durbar_Square.jpg
+- **patan-durbar-square-tour.jpg** — "File:Patan Durbar Square.jpg" by Welsom, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Patan_Durbar_Square.jpg
+- **nagarkot-sunrise-tour.jpg** — "File:Nagarkot.jpg" by Mohant1313, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Nagarkot.jpg
+- **chandragiri-hills-tour.jpg** — "File:Chandragiri Hills.jpg" by Prakash Gopali85, CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Chandragiri_Hills.jpg
+- **lo-manthang-upper-mustang-trek.jpg** — "File:Lo Manthang.jpg" by Glama1, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Lo_Manthang.jpg
