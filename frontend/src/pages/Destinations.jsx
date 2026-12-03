@@ -22,6 +22,21 @@ const destinations = [
   { name: "Nagarkot", province: "Bagmati", photo: "/images/packages/nagarkot-sunrise-tour.jpg", packageId: "nagarkot-sunrise-tour" },
   { name: "Chandragiri", province: "Bagmati", photo: "/images/packages/chandragiri-hills-tour.jpg", packageId: "chandragiri-hills-tour" },
   { name: "Lo Manthang", province: "Gandaki", photo: "/images/packages/lo-manthang-upper-mustang-trek.jpg", packageId: "lo-manthang-upper-mustang-trek" },
+  { name: "Pachal Jharana", province: "Karnali", photo: "/images/packages/pachal-jharana-waterfall-tour.jpg", packageId: "pachal-jharana-waterfall-tour" },
+  { name: "Bulbulule", province: "Karnali", photo: "/images/packages/bulbulule-tour.jpg", packageId: "bulbulule-tour" },
+  { name: "Manang", province: "Gandaki", photo: "/images/packages/manang-valley-tour.jpg", packageId: "manang-valley-tour" },
+  { name: "Machhapuchhre (Fishtail)", province: "Gandaki", photo: "/images/packages/machhapuchhre-viewpoint-tour.jpg", packageId: "machhapuchhre-viewpoint-tour" },
+  { name: "Api Himal", province: "Sudurpashchim", photo: "/images/packages/api-himal-trek.jpg", packageId: "api-himal-trek" },
+  { name: "8,000m+ Peaks Expedition", province: "Himalayan", photo: "/images/packages/nepal-8000m-peaks-expedition.jpg", packageId: "nepal-8000m-peaks-expedition" },
+  { name: "Tripurasundari Temple", province: "Karnali", photo: "/images/packages/tripurasundari-temple-tour.jpg", packageId: "tripurasundari-temple-tour" },
+  { name: "Chhayanath Temple", province: "Karnali", photo: "/images/packages/chhayanath-temple-tour.jpg", packageId: "chhayanath-temple-tour" },
+  { name: "Kankrebihar", province: "Karnali", photo: "/images/packages/kankrebihar-tour.jpg", packageId: "kankrebihar-tour" },
+  { name: "Deuti Bajyai Temple", province: "Karnali", photo: "/images/packages/deuti-bajyai-temple-tour.jpg", packageId: "deuti-bajyai-temple-tour" },
+  { name: "Badimalika Temple", province: "Sudurpashchim", photo: "/images/packages/badimalika-temple-trek.jpg", packageId: "badimalika-temple-trek" },
+  { name: "Bardiya National Park", province: "Lumbini", photo: "/images/packages/bardiya-national-park-safari.jpg", packageId: "bardiya-national-park-safari" },
+  { name: "Banke National Park", province: "Lumbini", photo: "/images/packages/banke-national-park-safari.jpg", packageId: "banke-national-park-safari" },
+  { name: "Jungle Safari (Terai)", province: "Terai", photo: "/images/packages/terai-jungle-safari.jpg", packageId: "terai-jungle-safari" },
+  { name: "Lake Mansarovar (via Humla)", province: "Cross-Border", photo: "/images/packages/kailash-mansarovar-yatra.jpg", packageId: "kailash-mansarovar-yatra" },
 ];
 
 export default function Destinations() {

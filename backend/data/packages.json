@@ -859,5 +859,414 @@
       { "label": "Package cost (per person)", "amount": 135000 },
       { "label": "Restricted area permit", "amount": 0 }
     ]
+  },
+  {
+    "id": "pachal-jharana-waterfall-tour",
+    "title": "Pachal Jharana Waterfall Tour",
+    "category": "Nature",
+    "loc": "Kalikot, Karnali",
+    "days": 3,
+    "price": 18000,
+    "badge": "Karnali",
+    "badgeClass": "badge-cultural",
+    "tags": ["Karnali Specialist", "Off the Beaten Path"],
+    "sky": "#0E7490",
+    "ground": "#164E63",
+    "rating": 4,
+    "photo": "/images/packages/pachal-jharana-waterfall-tour.jpg",
+    "summary": "A journey to one of Nepal's tallest waterfalls, the remote and dramatic Pachal Jharana in Kalikot district.",
+    "itinerary": [
+      { "title": "Day 1 — Drive to Kalikot", "text": "Overland journey into Kalikot district, overnight at a local lodge." },
+      { "title": "Day 2 — Pachal Jharana viewpoint", "text": "Trek to the waterfall viewpoint for close-up views of the falls." },
+      { "title": "Day 3 — Return journey", "text": "Drive back, departure." }
+    ],
+    "inclusions": ["Private vehicle", "Local guide", "Lodge accommodation"],
+    "exclusions": ["Meals", "Travel insurance", "Personal expenses", "Tips"],
+    "priceBreakdown": [
+      { "label": "Package cost (per person)", "amount": 18000 },
+      { "label": "Local permits", "amount": 0 }
+    ]
+  },
+  {
+    "id": "bulbulule-tour",
+    "title": "Bulbulule Tour",
+    "category": "Nature",
+    "loc": "Surkhet, Karnali",
+    "days": 1,
+    "price": 2500,
+    "badge": "Karnali",
+    "badgeClass": "badge-cultural",
+    "tags": ["Half-Day", "Family Friendly"],
+    "sky": "#0D9488",
+    "ground": "#134E4A",
+    "rating": 4,
+    "photo": "/images/packages/bulbulule-tour.jpg",
+    "summary": "A relaxed visit to Bulbulule, a spring-fed lake and park on the edge of Birendranagar, Surkhet.",
+    "itinerary": [
+      { "title": "Morning — Hotel pickup", "text": "Drive to the Bulbulule lake and park area." },
+      { "title": "Lake & park visit", "text": "Boating, walking trails and picnic time by the spring-fed lake." },
+      { "title": "Return transfer", "text": "Drop-off back at your hotel." }
+    ],
+    "inclusions": ["Private vehicle", "Local guide", "Park entry fee"],
+    "exclusions": ["Meals", "Boating fee (optional add-on)", "Personal expenses", "Tips"],
+    "priceBreakdown": [
+      { "label": "Package cost (per person)", "amount": 2500 },
+      { "label": "Park entry fee", "amount": 0 }
+    ]
+  },
+  {
+    "id": "manang-valley-tour",
+    "title": "Manang Valley Tour",
+    "category": "Trekking",
+    "loc": "Manang, Gandaki",
+    "days": 6,
+    "price": 42000,
+    "badge": "Popular",
+    "badgeClass": "badge-popular",
+    "tags": ["High Altitude", "TAAN Verified"],
+    "sky": "#2563EB",
+    "ground": "#1E3A8A",
+    "rating": 5,
+    "photo": "/images/packages/manang-valley-tour.jpg",
+    "summary": "A high-altitude cultural trek through Manang's Tibetan-influenced villages beneath the Annapurna range.",
+    "itinerary": [
+      { "title": "Day 1-2 — Besisahar to Chame", "text": "Drive and trek through the lower Marsyangdi valley." },
+      { "title": "Day 3-4 — Chame to Manang", "text": "Trek past Pisang and Braga to Manang village." },
+      { "title": "Day 5 — Manang acclimatisation", "text": "Rest day, side hike to Gangapurna Lake and the ice lake viewpoint." },
+      { "title": "Day 6 — Return to Chame/Besisahar", "text": "Begin the descent, drive back to Kathmandu or Pokhara." }
+    ],
+    "inclusions": ["Guide & porter", "Teahouse accommodation", "ACAP & TIMS permits", "All trek meals"],
+    "exclusions": ["International flights", "Nepal visa", "Travel insurance", "Personal gear", "Tips"],
+    "priceBreakdown": [
+      { "label": "Package cost (per person)", "amount": 42000 },
+      { "label": "ACAP & TIMS permits", "amount": 0 }
+    ]
+  },
+  {
+    "id": "machhapuchhre-viewpoint-tour",
+    "title": "Machhapuchhre (Fishtail) Viewpoint Tour",
+    "category": "Trekking",
+    "loc": "Kaski, Gandaki",
+    "days": 4,
+    "price": 22000,
+    "badge": "Scenic",
+    "badgeClass": "badge-popular",
+    "tags": ["Himalayan Views", "Short Trek"],
+    "sky": "#1D4ED8",
+    "ground": "#172554",
+    "rating": 5,
+    "photo": "/images/packages/machhapuchhre-viewpoint-tour.jpg",
+    "summary": "A short Annapurna-region trek for close-up views of the sacred, unclimbed Machhapuchhre (Fishtail) peak.",
+    "itinerary": [
+      { "title": "Day 1 — Pokhara to Kande/Dhampus", "text": "Drive and start trekking into the foothills." },
+      { "title": "Day 2-3 — Trek to Mardi Himal/Low Camp", "text": "Climb through rhododendron forest toward the Fishtail viewpoint." },
+      { "title": "Day 4 — Descend & return to Pokhara", "text": "Trek down and transfer back." }
+    ],
+    "inclusions": ["Guide & porter", "Teahouse accommodation", "ACAP permit", "All trek meals"],
+    "exclusions": ["International/domestic flights", "Nepal visa", "Travel insurance", "Personal gear", "Tips"],
+    "priceBreakdown": [
+      { "label": "Package cost (per person)", "amount": 22000 },
+      { "label": "ACAP permit", "amount": 0 }
+    ]
+  },
+  {
+    "id": "api-himal-trek",
+    "title": "Api Himal Trek",
+    "category": "Trekking",
+    "loc": "Darchula, Sudurpashchim",
+    "days": 16,
+    "price": 120000,
+    "badge": "Adventurous",
+    "badgeClass": "badge-adv",
+    "tags": ["High Altitude", "Restricted Area", "Far-Western Nepal"],
+    "sky": "#3B82F6",
+    "ground": "#1E293B",
+    "rating": 4,
+    "photo": "/images/packages/api-himal-trek.jpg",
+    "summary": "A remote far-western expedition-style trek toward Api Himal, one of Nepal's least-visited major peaks.",
+    "itinerary": [
+      { "title": "Day 1-3 — Kathmandu to Darchula", "text": "Flight and drive to the Darchula trailhead." },
+      { "title": "Day 4-10 — Trek toward Api base area", "text": "Trek through remote Far-Western villages and forest trails." },
+      { "title": "Day 11-12 — Api base area exploration", "text": "Acclimatisation and viewpoint hikes." },
+      { "title": "Day 13-15 — Return trek to Darchula", "text": "Retrace the route back." },
+      { "title": "Day 16 — Fly/drive back to Kathmandu", "text": "Departure." }
+    ],
+    "inclusions": ["Restricted area permit", "Domestic flights/transport", "Guide & porters", "Camping/lodge as available", "All trek meals"],
+    "exclusions": ["International flights", "Nepal visa", "Travel/rescue insurance", "Personal gear", "Tips"],
+    "priceBreakdown": [
+      { "label": "Package cost (per person)", "amount": 120000 },
+      { "label": "Restricted area permit", "amount": 0 }
+    ]
+  },
+  {
+    "id": "nepal-8000m-peaks-expedition",
+    "title": "8,000m+ Peaks Expedition",
+    "category": "Expedition",
+    "loc": "Nepal Himalaya",
+    "days": 45,
+    "price": 950000,
+    "badge": "Expedition",
+    "badgeClass": "badge-adv",
+    "tags": ["High Altitude", "Mountaineering", "Small Group"],
+    "sky": "#1E3A8A",
+    "ground": "#0B1120",
+    "rating": 5,
+    "photo": "/images/packages/nepal-8000m-peaks-expedition.jpg",
+    "summary": "A guided mountaineering expedition to one of Nepal's eight-thousanders (Everest, Lhotse, Makalu or Manaslu), with full logistics and Sherpa support.",
+    "itinerary": [
+      { "title": "Day 1-5 — Kathmandu prep & fly-in", "text": "Gear check, permits, fly to the expedition's regional airstrip." },
+      { "title": "Day 6-15 — Trek to Base Camp", "text": "Multi-day approach trek with acclimatisation stops." },
+      { "title": "Day 16-38 — Climbing rotations", "text": "Camp-to-camp rotations with Sherpa support, building toward a summit push." },
+      { "title": "Day 39-42 — Summit push", "text": "Weather-dependent summit attempt." },
+      { "title": "Day 43-45 — Descend & fly to Kathmandu", "text": "Return trek and departure flight." }
+    ],
+    "inclusions": ["Peak royalty & permits", "Sherpa climbing support", "Base camp logistics & oxygen", "Domestic flights", "All expedition meals"],
+    "exclusions": ["International flights", "Nepal visa", "Personal climbing gear", "High-altitude rescue insurance", "Tips"],
+    "priceBreakdown": [
+      { "label": "Package cost (per person)", "amount": 950000 },
+      { "label": "Peak royalty & permits", "amount": 0 }
+    ]
+  },
+  {
+    "id": "tripurasundari-temple-tour",
+    "title": "Tripurasundari Temple Tour",
+    "category": "Pilgrimage",
+    "loc": "Dolpa, Karnali",
+    "days": 2,
+    "price": 15000,
+    "badge": "Pilgrimage",
+    "badgeClass": "badge-cultural",
+    "tags": ["Shaktipeeth", "Off the Beaten Path"],
+    "sky": "#7C2D12",
+    "ground": "#431407",
+    "rating": 5,
+    "photo": "/images/packages/tripurasundari-temple-tour.jpg",
+    "summary": "A pilgrimage to Bala Tripurasundari, a revered Shaktipeeth temple on the banks of the Thuli Bheri river in Dolpa.",
+    "itinerary": [
+      { "title": "Day 1 — Fly to Dolpa, drive to Tripurakot", "text": "Travel to the temple town of Tripurakot on the Thuli Bheri river." },
+      { "title": "Day 2 — Temple darshan & return", "text": "Morning puja and darshan, return flight to Kathmandu/Nepalgunj." }
+    ],
+    "inclusions": ["Domestic flights", "Local guide", "Lodge accommodation"],
+    "exclusions": ["Meals", "Travel insurance", "Personal expenses", "Tips"],
+    "priceBreakdown": [
+      { "label": "Package cost (per person)", "amount": 15000 },
+      { "label": "Local permits", "amount": 0 }
+    ]
+  },
+  {
+    "id": "chhayanath-temple-tour",
+    "title": "Chhayanath Temple Tour",
+    "category": "Pilgrimage",
+    "loc": "Mugu, Karnali",
+    "days": 2,
+    "price": 16000,
+    "badge": "Pilgrimage",
+    "badgeClass": "badge-cultural",
+    "tags": ["Off the Beaten Path", "Karnali Specialist"],
+    "sky": "#4C1D95",
+    "ground": "#1E1B4B",
+    "rating": 4,
+    "photo": "/images/packages/chhayanath-temple-tour.jpg",
+    "summary": "A visit to Chhayanath Dham near Gamgadhi, a forest shrine opened to pilgrims during Janai Purnima.",
+    "itinerary": [
+      { "title": "Day 1 — Fly to Gamgadhi", "text": "Scenic flight into Mugu district, drive/walk toward Chhayanath Dham." },
+      { "title": "Day 2 — Temple visit & return", "text": "Darshan at the forest shrine, return flight." }
+    ],
+    "inclusions": ["Domestic flights", "Local guide", "Lodge accommodation"],
+    "exclusions": ["Meals", "Travel insurance", "Personal expenses", "Tips"],
+    "priceBreakdown": [
+      { "label": "Package cost (per person)", "amount": 16000 },
+      { "label": "Local permits", "amount": 0 }
+    ]
+  },
+  {
+    "id": "kankrebihar-tour",
+    "title": "Kankrebihar Temple Tour",
+    "category": "Cultural",
+    "loc": "Surkhet, Karnali",
+    "days": 1,
+    "price": 3000,
+    "badge": "Heritage",
+    "badgeClass": "badge-cultural",
+    "tags": ["Half-Day", "12th-Century Heritage"],
+    "sky": "#78350F",
+    "ground": "#292524",
+    "rating": 4,
+    "photo": "/images/packages/kankrebihar-tour.jpg",
+    "summary": "A visit to the 12th-century stone Kankrebihar Temple, set in jungle on the edge of the Surkhet valley.",
+    "itinerary": [
+      { "title": "Morning — Hotel pickup", "text": "Drive to the Kankrebihar temple site, 6km from Birendranagar." },
+      { "title": "Temple & valley viewpoint", "text": "Guided visit to the stone temple and the Surkhet valley viewpoint." },
+      { "title": "Return transfer", "text": "Drop-off back at your hotel." }
+    ],
+    "inclusions": ["Private vehicle", "Local guide", "Site entry fee"],
+    "exclusions": ["Meals", "Personal expenses", "Tips"],
+    "priceBreakdown": [
+      { "label": "Package cost (per person)", "amount": 3000 },
+      { "label": "Site entry fee", "amount": 0 }
+    ]
+  },
+  {
+    "id": "deuti-bajyai-temple-tour",
+    "title": "Deuti Bajyai Temple Tour",
+    "category": "Pilgrimage",
+    "loc": "Surkhet, Karnali",
+    "days": 1,
+    "price": 2800,
+    "badge": "Pilgrimage",
+    "badgeClass": "badge-cultural",
+    "tags": ["Half-Day", "Local Culture"],
+    "sky": "#9A3412",
+    "ground": "#431407",
+    "rating": 4,
+    "photo": "/images/packages/deuti-bajyai-temple-tour.jpg",
+    "summary": "A visit to the Gangamala Deuti Bajyai Temple in Pipira, a major pilgrimage site of Surkhet district.",
+    "itinerary": [
+      { "title": "Morning — Hotel pickup", "text": "Drive to the Deuti Bajyai temple in Pipira, Birendranagar." },
+      { "title": "Temple visit", "text": "Guided darshan and tour of the temple grounds." },
+      { "title": "Return transfer", "text": "Drop-off back at your hotel." }
+    ],
+    "inclusions": ["Private vehicle", "Local guide", "Site entry fee"],
+    "exclusions": ["Meals", "Personal expenses", "Tips"],
+    "priceBreakdown": [
+      { "label": "Package cost (per person)", "amount": 2800 },
+      { "label": "Site entry fee", "amount": 0 }
+    ]
+  },
+  {
+    "id": "badimalika-temple-trek",
+    "title": "Badimalika Temple Trek",
+    "category": "Pilgrimage",
+    "loc": "Bajura, Sudurpashchim",
+    "days": 5,
+    "price": 35000,
+    "badge": "Pilgrimage",
+    "badgeClass": "badge-cultural",
+    "tags": ["High Altitude", "UNESCO Tentative List"],
+    "sky": "#065F46",
+    "ground": "#022C22",
+    "rating": 5,
+    "photo": "/images/packages/badimalika-temple-trek.jpg",
+    "summary": "A high-altitude pilgrimage trek to Badimalika Temple at 3,800m, one of Nepal's most revered Shakti shrines.",
+    "itinerary": [
+      { "title": "Day 1-2 — Kathmandu to Martadi", "text": "Flight and drive into Bajura district." },
+      { "title": "Day 3-4 — Trek to Badimalika", "text": "Climb through forest and alpine meadows to the temple." },
+      { "title": "Day 5 — Darshan & return", "text": "Temple visit and descent toward Martadi." }
+    ],
+    "inclusions": ["Domestic flights", "Guide & porter", "Lodge/camping accommodation", "Local permits"],
+    "exclusions": ["Meals", "Travel insurance", "Personal gear", "Tips"],
+    "priceBreakdown": [
+      { "label": "Package cost (per person)", "amount": 35000 },
+      { "label": "Local permits", "amount": 0 }
+    ]
+  },
+  {
+    "id": "bardiya-national-park-safari",
+    "title": "Bardiya National Park Safari",
+    "category": "Wildlife",
+    "loc": "Bardiya, Lumbini",
+    "days": 3,
+    "price": 16000,
+    "badge": "Wildlife",
+    "badgeClass": "badge-cultural",
+    "tags": ["Tiger Spotting", "Family Friendly"],
+    "sky": "#4D7C0F",
+    "ground": "#1A2E05",
+    "rating": 5,
+    "photo": "/images/packages/bardiya-national-park-safari.jpg",
+    "summary": "A wildlife safari through Nepal's largest and wildest Terai national park, known for its healthy Bengal tiger population.",
+    "itinerary": [
+      { "title": "Day 1 — Arrival & village walk", "text": "Transfer to lodge, Tharu village tour." },
+      { "title": "Day 2 — Jungle activities", "text": "Jeep safari, canoe ride on the Karnali/Geruwa river, nature walk." },
+      { "title": "Day 3 — Bird watching & departure", "text": "Morning walk, transfer back." }
+    ],
+    "inclusions": ["Lodge accommodation", "All jungle activities", "Park entry fees", "Full board meals"],
+    "exclusions": ["International/domestic flights", "Nepal visa", "Travel insurance", "Tips"],
+    "priceBreakdown": [
+      { "label": "Package cost (per person)", "amount": 16000 },
+      { "label": "Park entry fees", "amount": 0 }
+    ]
+  },
+  {
+    "id": "banke-national-park-safari",
+    "title": "Banke National Park Safari",
+    "category": "Wildlife",
+    "loc": "Banke, Lumbini",
+    "days": 2,
+    "price": 11000,
+    "badge": "Wildlife",
+    "badgeClass": "badge-cultural",
+    "tags": ["Off the Beaten Path", "Family Friendly"],
+    "sky": "#3F6212",
+    "ground": "#1A2E05",
+    "rating": 4,
+    "photo": "/images/packages/banke-national-park-safari.jpg",
+    "summary": "A quieter alternative safari in the Banke National Park, a lesser-visited Terai wilderness connected to Bardiya.",
+    "itinerary": [
+      { "title": "Day 1 — Arrival & jeep safari", "text": "Transfer to lodge, afternoon jeep safari." },
+      { "title": "Day 2 — Nature walk & departure", "text": "Morning nature walk, transfer back." }
+    ],
+    "inclusions": ["Lodge accommodation", "Jeep safari", "Park entry fees", "Full board meals"],
+    "exclusions": ["International/domestic flights", "Nepal visa", "Travel insurance", "Tips"],
+    "priceBreakdown": [
+      { "label": "Package cost (per person)", "amount": 11000 },
+      { "label": "Park entry fees", "amount": 0 }
+    ]
+  },
+  {
+    "id": "terai-jungle-safari",
+    "title": "Terai Jungle Safari",
+    "category": "Wildlife",
+    "loc": "Terai, Nepal",
+    "days": 3,
+    "price": 14000,
+    "badge": "Family",
+    "badgeClass": "badge-cultural",
+    "tags": ["Family Friendly", "Flexible Park Choice"],
+    "sky": "#166534",
+    "ground": "#052E16",
+    "rating": 5,
+    "photo": "/images/packages/terai-jungle-safari.jpg",
+    "summary": "A general jungle safari experience across Nepal's Terai lowlands — jeep safari, elephant-back wildlife viewing and village culture, at the park of your choice (Chitwan, Bardiya or Banke).",
+    "itinerary": [
+      { "title": "Day 1 — Arrival & village walk", "text": "Transfer to resort/lodge, Tharu village tour." },
+      { "title": "Day 2 — Jungle activities", "text": "Jeep safari, canoe ride, elephant-back wildlife viewing." },
+      { "title": "Day 3 — Bird watching & departure", "text": "Morning walk, transfer back." }
+    ],
+    "inclusions": ["Resort/lodge accommodation", "All jungle activities", "Park entry fees", "Full board meals"],
+    "exclusions": ["International/domestic flights", "Nepal visa", "Travel insurance", "Tips"],
+    "priceBreakdown": [
+      { "label": "Package cost (per person)", "amount": 14000 },
+      { "label": "Park entry fees", "amount": 0 }
+    ]
+  },
+  {
+    "id": "kailash-mansarovar-yatra",
+    "title": "Kailash Mansarovar Yatra (via Humla)",
+    "category": "Pilgrimage",
+    "loc": "Humla, Nepal / Tibet, China",
+    "days": 12,
+    "price": 280000,
+    "badge": "Cross-Border",
+    "badgeClass": "badge-adv",
+    "tags": ["High Altitude", "Cross-Border", "Pilgrimage"],
+    "sky": "#1E40AF",
+    "ground": "#0F172A",
+    "rating": 5,
+    "photo": "/images/packages/kailash-mansarovar-yatra.jpg",
+    "summary": "An overland pilgrimage via Humla and the Hilsa border crossing to sacred Lake Mansarovar and Mount Kailash in Tibet.",
+    "itinerary": [
+      { "title": "Day 1-2 — Kathmandu to Simikot", "text": "Fly via Nepalgunj to Simikot, Humla." },
+      { "title": "Day 3-4 — Simikot to Hilsa border", "text": "Trek/drive to the Hilsa border crossing into Tibet." },
+      { "title": "Day 5-8 — Lake Mansarovar & Kailash parikrama", "text": "Overland travel to Lake Mansarovar, holy bath, and the Kailash kora." },
+      { "title": "Day 9-11 — Return to Hilsa/Simikot", "text": "Retrace the route back across the border." },
+      { "title": "Day 12 — Fly to Kathmandu", "text": "Return flight via Nepalgunj." }
+    ],
+    "inclusions": ["Chinese pilgrimage permit", "Domestic flights", "Guide & ground transport", "Hotel/camping accommodation", "Most meals"],
+    "exclusions": ["International flights", "Nepal visa", "Chinese visa fees", "Travel/rescue insurance", "Tips"],
+    "priceBreakdown": [
+      { "label": "Package cost (per person)", "amount": 280000 },
+      { "label": "Chinese pilgrimage permit", "amount": 0 }
+    ]
   }
 ]

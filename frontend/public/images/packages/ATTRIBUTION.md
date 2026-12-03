@@ -22,3 +22,18 @@
 - **nagarkot-sunrise-tour.jpg** — "File:Nagarkot.jpg" by Mohant1313, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Nagarkot.jpg
 - **chandragiri-hills-tour.jpg** — "File:Chandragiri Hills.jpg" by Prakash Gopali85, CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Chandragiri_Hills.jpg
 - **lo-manthang-upper-mustang-trek.jpg** — "File:Lo Manthang.jpg" by Glama1, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Lo_Manthang.jpg
+- **pachal-jharana-waterfall-tour.jpg** — "File:पचाल.JPG" by Krish Dulal, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:%E0%A4%AA%E0%A4%9A%E0%A4%BE%E0%A4%B2.JPG
+- **bulbulule-tour.jpg** — "File:Bulbule Lake 01.JPG" by Krish Dulal, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Bulbule_Lake_01.JPG
+- **manang-valley-tour.jpg** — "File:Manang village.jpg" by Schutz, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Manang_village.jpg
+- **machhapuchhre-viewpoint-tour.jpg** — "File:Machhapuchhre Himal (Fishtail).jpg" by UKESH18, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Machhapuchhre_Himal_(Fishtail).jpg
+- **api-himal-trek.jpg** — "File:Api south face.jpg" by Danielvandermaas, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Api_south_face.jpg
+- **nepal-8000m-peaks-expedition.jpg** — "File:Everest, Lhotse and Makalu.jpg" by Nirojsedhai, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Everest,_Lhotse_and_Makalu.jpg
+- **tripurasundari-temple-tour.jpg** — "File:Shree bala tripurasundari mai dolpa rajesh.jpg" by Rajyes03, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Shree_bala_tripurasundari_mai_dolpa_rajesh.jpg
+- **chhayanath-temple-tour.jpg** — "File:Moon rise above Chhayanath mountain range.jpg" by Himalshrestha7, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Moon_rise_above_Chhayanath_mountain_range.jpg
+- **kankrebihar-tour.jpg** — "File:Kakrebihar Temple.jpg" by Geetakrawal, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Kakrebihar_Temple.jpg
+- **deuti-bajyai-temple-tour.jpg** — "File:Deuti Bajai Temple.JPG" by Ganesh Paudel, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Deuti_Bajai_Temple.JPG
+- **badimalika-temple-trek.jpg** — "File:Badimalika Temple, Bajura, Nepal.jpg" by sigdelsanjog, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Badimalika_Temple,_Bajura,_Nepal.jpg
+- **bardiya-national-park-safari.jpg** — "File:Grassland of Bardia National Park.jpg" by Sarojpandey, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Grassland_of_Bardia_National_Park.jpg
+- **banke-national-park-safari.jpg** — "File:Banke National Park.jpg" by Hopingyousuf, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Banke_National_Park.jpg
+- **terai-jungle-safari.jpg** — "File:Elephant Safari.jpg" by AartiSubedi01, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Elephant_Safari.jpg
+- **kailash-mansarovar-yatra.jpg** — "File:Manasarovar with small temples.jpg" by Andy Engelson, CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Manasarovar_with_small_temples.jpg
